@@ -1,65 +1,161 @@
-import Image from "next/image";
+"use client";
+import Link from "next/link";
 
-export default function Home() {
+export default function HomePage() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
+    <>
+      {/* HERO SECTION */}
+      <section
+        className="relative flex items-center justify-center text-center text-white"
+        style={{
+          backgroundImage:
+            "url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1200&q=60&auto=format&fit=crop')",
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+          height: "85vh",
+        }}
+      >
+        <div className="absolute inset-0 bg-blue-900/60 backdrop-blur-sm"></div>
+
+        <div className="relative z-10 container mx-auto px-6 py-16">
+          <h1
+            className="text-5xl md:text-7xl font-extrabold drop-shadow-lg"
+            data-aos="fade-up"
+          >
+            Style Meets Nature
           </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+
+          <p
+            className="mt-6 text-lg md:text-xl max-w-2xl mx-auto opacity-90"
+            data-aos="fade-up"
+            data-aos-delay="120"
+          >
+            Fashion for every soul. Refreshment for every body.
           </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+
+          <Link
+            href="/catalog"
+            className="inline-block mt-8 px-8 py-3 rounded-full text-lg font-semibold shadow-lg transition transform hover:scale-105"
+            style={{ backgroundColor: "#FF7A00", color: "white" }}
+            data-aos="zoom-in"
+            data-aos-delay="200"
           >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
+            Explore Collection
+          </Link>
+        </div>
+      </section>
+
+      {/* FEATURES */}
+      <section className="py-16 bg-white text-center">
+        <div className="container mx-auto px-6">
+          <h2 className="text-3xl font-bold text-blue-900 mb-12">
+            Why Choose Mizzaminu?
+          </h2>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
+            <FeatureCard
+              title="Unisex Fashion"
+              text="Stylish, modern, and inclusive fashion for all genders."
+              delay="0"
             />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+            <FeatureCard
+              title="Organic Drinks"
+              text="Healthy, refreshing beverages crafted from nature."
+              delay="150"
+            />
+            <FeatureCard
+              title="Fast Delivery"
+              text="Get your orders delivered quickly and safely."
+              delay="300"
+            />
+          </div>
         </div>
-      </main>
+      </section>
+
+      {/* PARALLAX / LIFESTYLE SECTION */}
+      <section
+        className="relative text-center text-white py-24"
+        style={{
+          backgroundImage:
+            "url('https://images.unsplash.com/photo-1556911220-e15b29be8c8a?auto=format&fit=crop&w=1350&q=80')",
+          backgroundSize: "cover",
+          backgroundAttachment: "fixed",
+          backgroundPosition: "center",
+        }}
+        data-aos="fade-up"
+      >
+        <div className="absolute inset-0 bg-blue-900/70"></div>
+
+        <div className="relative z-10 container mx-auto px-6">
+          <h2 className="text-4xl font-extrabold mb-4 drop-shadow-lg">
+            Join the Mizzaminu Lifestyle
+          </h2>
+          <p className="text-lg opacity-90 mb-6">
+            Where comfort, style, and wellness meet in perfect harmony.
+          </p>
+          <Link
+            href="/about"
+            className="border border-white px-6 py-3 rounded-full text-lg font-medium hover:bg-white hover:text-blue-900 transition"
+          >
+            Learn More
+          </Link>
+        </div>
+      </section>
+
+      {/* NEWSLETTER */}
+      <section className="py-16 text-center bg-blue-50">
+        <div className="container mx-auto px-6" data-aos="zoom-in">
+          <h2 className="text-3xl font-bold text-blue-900 mb-4">
+            Stay Updated
+          </h2>
+          <p className="text-gray-700">
+            Be the first to hear about new arrivals and exclusive offers.
+          </p>
+
+          <form
+            className="flex justify-center mt-6"
+            onSubmit={(e) => {
+              e.preventDefault();
+              alert("Thank you for subscribing!");
+              (e.target as HTMLFormElement).reset();
+            }}
+          >
+            <input
+              type="email"
+              required
+              placeholder="Enter your email"
+              className="p-3 w-1/2 rounded-l-lg border border-blue-300 outline-none focus:ring-2 focus:ring-blue-500"
+            />
+            <button
+              className="px-6 rounded-r-lg font-semibold"
+              style={{ backgroundColor: "#FF7A00", color: "white" }}
+            >
+              Subscribe
+            </button>
+          </form>
+        </div>
+      </section>
+    </>
+  );
+}
+
+function FeatureCard({
+  title,
+  text,
+  delay,
+}: {
+  title: string;
+  text: string;
+  delay?: string;
+}) {
+  return (
+    <div
+      className="p-6 bg-white shadow-lg rounded-xl border hover:shadow-xl transition"
+      data-aos="zoom-in"
+      data-aos-delay={delay}
+    >
+      <h3 className="text-xl font-bold text-blue-900 mb-2">{title}</h3>
+      <p className="text-gray-600">{text}</p>
     </div>
   );
 }

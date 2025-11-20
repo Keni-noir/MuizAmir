@@ -1,0 +1,72 @@
+export default function AboutPage() {
+  return (
+    <>
+      {/* HERO */}
+      <section
+        className="relative flex items-center justify-center text-center text-white"
+        style={{
+          backgroundImage: `url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1200&q=60&auto=format&fit=crop')`,
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+          height: "80vh",
+        }}
+      >
+        <div className="absolute inset-0 bg-[#0a1a2f]/70 backdrop-blur-[1px]" />
+
+        <div className="relative z-10 container mx-auto px-4 py-24" data-aos="fade-up">
+          <h1 className="text-4xl md:text-6xl font-extrabold drop-shadow-lg">Our Story</h1>
+          <p className="mt-4 text-lg md:text-xl opacity-90">
+            Blending style, wellness, and sustainability in every product.
+          </p>
+        </div>
+      </section>
+
+      {/* ABOUT CONTENT */}
+      <section className="py-16 bg-[#ffffff]">
+        <div className="container mx-auto px-4">
+          <div className="grid md:grid-cols-2 gap-10 items-center">
+            <img
+              src="https://images.unsplash.com/photo-1577563908411-5077b6dc7624?w=900&q=60&auto=format&fit=crop"
+              alt="About"
+              className="rounded-2xl shadow-xl border border-gray-200"
+              data-aos="fade-right"
+            />
+
+            <div data-aos="fade-left">
+              <h2 className="text-[#ff8c00] font-extrabold text-2xl tracking-wide">
+                Who We Are
+              </h2>
+
+              <p className="mt-4 text-gray-700 leading-relaxed">
+                Mizzaminu Ventures is a small business with a big vision — to combine the art of fashion with the essence of natural living.
+              </p>
+
+              <p className="mt-3 text-gray-700 leading-relaxed">
+                From elegant, unisex clothing to refreshing organic beverages, we celebrate individuality and sustainability. Each piece and product reflects our commitment to quality, comfort, and the environment.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* QUOTE SECTION */}
+      <section
+        className="text-center text-white py-24 relative"
+        style={{
+          backgroundImage: `url('https://images.unsplash.com/photo-1556911220-e15b29be8c8a?auto=format&fit=crop&w=1350&q=80')`,
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+        }}
+        data-aos="fade-up"
+      >
+        <div className="absolute inset-0 bg-[#0a1a2f]/70 backdrop-blur-sm" />
+
+        <div className="relative container mx-auto px-4">
+          <h2 className="text-3xl md:text-4xl font-bold text-[#ff8c00] drop-shadow-lg">
+            “True style is feeling good in what you wear and drink.”
+          </h2>
+        </div>
+      </section>
+    </>
+  );
+}
