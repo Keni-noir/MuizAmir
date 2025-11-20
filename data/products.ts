@@ -42,6 +42,24 @@ import AK20 from "/public/images/AK20.jpeg";
 import AK21 from "/public/images/AK21.jpeg";
 import AK22 from "/public/images/AK22.jpeg";
 import AK23 from "/public/images/AK23.jpeg";
+import YD1 from "/public/images/YD1.jpeg";
+import YD2 from "/public/images/YD2.jpeg";
+import YD3 from "/public/images/YD3.jpeg";
+import YD4 from "/public/images/YD4.jpeg";
+import YD5 from "/public/images/YD5.jpeg";
+import YD6 from "/public/images/YD6.jpeg";
+import YD7 from "/public/images/YD7.jpeg";
+import YD8 from "/public/images/YD8.jpeg";
+import YD9 from "/public/images/YD9.jpeg";
+import YD10 from "/public/images/YD10.jpeg";
+import YD11 from "/public/images/YD11.jpeg";
+import YD12 from "/public/images/YD12.jpeg";
+import YD13 from "/public/images/YD13.jpeg";
+import YD14 from "/public/images/YD14.jpeg";
+import YD15 from "/public/images/YD15.jpeg";
+import YD16 from "/public/images/YD16.jpeg";
+import YD17 from "/public/images/YD17.jpeg";
+import YD18 from "/public/images/YD18.jpeg";
 
 export interface Product {
   id: number;
@@ -352,5 +370,131 @@ export const products: Product[] = [
     price: 12500,
     img: AK23,
     category:"Ankara"
+  },
+  {
+    id: 44,
+    title: " Classic White Material",
+    price: 12500,
+    img: YD1,
+    category:"Material"
+  },
+  {
+    id: 45,
+    title: "Gray Material",
+    price: 12500,
+    img: YD2,
+    category:"Material"
+  },
+  {
+    id: 46,
+    title: "Dark Gray Material",
+    price: 12500,
+    img: YD3,
+    category:"Material"
+  },
+  {
+    id: 47,
+    title: "White Material",
+    price: 12500,
+    img: YD4,
+    category:"Material"
+  },
+  {
+    id: 48,
+    title: "Sky Blue Material",
+    price: 12500,
+    img: YD5,
+    category:"Material"
+  },
+  {
+    id: 49,
+    title: "Classic Materials",
+    price: 12500,
+    img: YD6,
+    category:"Material"
+  },
+  {
+    id: 50,
+    title: "Doted White Brown Material",
+    price: 12500,
+    img: YD7,
+    category:"Material"
+  },
+  {
+    id: 51,
+    title: "Doted White & Navy Blue Material",
+    price: 12500,
+    img: YD8,
+    category:"Material"
+  },
+  {
+    id: 52,
+    title: "Doted White & Green Material",
+    price: 12500,
+    img: YD9,
+    category:"Material"
+  },
+  {
+    id: 53,
+    title: "Doted White & Blue Material",
+    price: 12500,
+    img: YD10,
+    category:"Material"
+  },
+  {
+    id: 54,
+    title: "Doted White & Sky Blue Material",
+    price: 12500,
+    img: YD11,
+    category:"Material"
+  },
+  {
+    id: 55,
+    title: "Brown Material",
+    price: 12500,
+    img: YD12,
+    category:"Material"
+  },
+  {
+    id: 56,
+    title: "Cream Fabric Material",
+    price: 12500,
+    img: YD13,
+    category:"Material"
+  },
+  {
+    id: 57,
+    title: "Fabric Material",
+    price: 12500,
+    img: YD14,
+    category:"Material"
+  },
+  {
+    id: 58,
+    title: "Bright Blue Fabric Material",
+    price: 12500,
+    img: YD15,
+    category:"Material"
+  },
+  {
+    id: 59,
+    title: "Purple Fabric Material",
+    price: 12500,
+    img: YD16,
+    category:"Material"
+  },
+  {
+    id: 60,
+    title: "Sky Blue Fabric Material",
+    price: 12500,
+    img: YD17,
+    category:"Material"
+  },
+  {
+    id: 61,
+    title: "Purple Fabric Material",
+    price: 12500,
+    img: YD18,
+    category:"Material"
   },
 ];

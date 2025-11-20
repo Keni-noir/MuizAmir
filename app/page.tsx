@@ -1,7 +1,35 @@
 "use client";
 import Link from "next/link";
+import Image from "next/image";
+import { products } from "@/data/products";
+import { useEffect, useState } from "react";
 
 export default function HomePage() {
+  // ------------------------------
+  //  CAROUSEL LOGIC
+  // ------------------------------
+  const [carouselItems, setCarouselItems] = useState<typeof products>([]);
+  const [currentIndex, setCurrentIndex] = useState(0);
+
+  useEffect(() => {
+    // Filter by category
+    const filtered = products.filter(
+      (p) => p.category === "Ankara" || p.category === "Tye & Dye"
+    );
+
+    // Shuffle and pick 10
+    const shuffled = [...filtered].sort(() => Math.random() - 0.5);
+    setCarouselItems(shuffled.slice(0, 10));
+  }, []);
+
+  // Auto-slide every 3s
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setCurrentIndex((prev) => (prev + 1) % carouselItems.length);
+    }, 3000);
+    return () => clearInterval(interval);
+  }, [carouselItems]);
+
   return (
     <>
       {/* HERO SECTION */}
@@ -18,18 +46,11 @@ export default function HomePage() {
         <div className="absolute inset-0 bg-blue-900/60 backdrop-blur-sm"></div>
 
         <div className="relative z-10 container mx-auto px-6 py-16">
-          <h1
-            className="text-5xl md:text-7xl font-extrabold drop-shadow-lg"
-            data-aos="fade-up"
-          >
+          <h1 className="text-5xl md:text-7xl font-extrabold drop-shadow-lg" data-aos="fade-up">
             Style Meets Nature
           </h1>
 
-          <p
-            className="mt-6 text-lg md:text-xl max-w-2xl mx-auto opacity-90"
-            data-aos="fade-up"
-            data-aos-delay="120"
-          >
+          <p className="mt-6 text-lg md:text-xl max-w-2xl mx-auto opacity-90" data-aos="fade-up" data-aos-delay="120">
             Fashion for every soul. Refreshment for every body.
           </p>
 
@@ -45,11 +66,36 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* ---------------------------- */}
+      {/* PRODUCT SLIDESHOW CAROUSEL */}
+      {/* ---------------------------- */}
+      <section className="py-16 bg-white">
+        <div className="container mx-auto w-3xl px-6">
+          <h2 className="text-3xl font-bold text-center text-blue-900 mb-10">
+            Trending Styles
+          </h2>
+
+          <div className="relative w-full h-80 overflow-hidden rounded-xl">
+            {carouselItems.length > 0 && (
+              <div className="absolute w-full h-full transition-all duration-700 ease-in-out">
+                <Image
+                  key={carouselItems[currentIndex].id}
+                  src={carouselItems[currentIndex].img}
+                  alt='image Carousel Item'
+                  fill
+                  className="object-cover rounded-xl"
+                />
+              </div>
+            )}
+          </div>
+        </div>
+      </section>
+
       {/* FEATURES */}
       <section className="py-16 bg-white text-center">
         <div className="container mx-auto px-6">
           <h2 className="text-3xl font-bold text-blue-900 mb-12">
-            Why Choose Mizzaminu?
+            Why Choose MuizAmir?
           </h2>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
@@ -139,15 +185,7 @@ export default function HomePage() {
   );
 }
 
-function FeatureCard({
-  title,
-  text,
-  delay,
-}: {
-  title: string;
-  text: string;
-  delay?: string;
-}) {
+function FeatureCard({ title, text, delay }: { title: string; text: string; delay?: string }) {
   return (
     <div
       className="p-6 bg-white shadow-lg rounded-xl border hover:shadow-xl transition"

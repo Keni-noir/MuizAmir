@@ -4,6 +4,7 @@ import "./globals.css";
 import Navbar from "@/components/navbar";
 import ScrollTop from "@/components/scrollup";
 import AOSClient from "@/components/AOSClient";
+import Footer from "@/components/footer";
 ;
 
 const geistSans = Geist({
@@ -17,7 +18,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Mizzaminu Ventures",
+  title: "MuizAmir Ventures",
   description: "Style Meets Nature",
 };
 
@@ -34,9 +35,7 @@ export default function RootLayout({
          <AOSClient />
         <Navbar />
         <main> {children} </main>
-        <footer className="mt-12">
-          <div className="text-center py-6 bg-black text-white">© 2025 Mizzaminu Ventures</div>
-        </footer>
+        <Footer />
          <ScrollTop />
       </body>
     </html>

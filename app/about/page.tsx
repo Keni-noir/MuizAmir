@@ -1,3 +1,7 @@
+"use client";
+import Image from "next/image";
+import AB1 from "@/public/images/AB1.jpeg";
+import AB2 from "@/public/images/AB2.jpeg";
 export default function AboutPage() {
   return (
     <>
@@ -25,8 +29,8 @@ export default function AboutPage() {
       <section className="py-16 bg-[#ffffff]">
         <div className="container mx-auto px-4">
           <div className="grid md:grid-cols-2 gap-10 items-center">
-            <img
-              src="https://images.unsplash.com/photo-1577563908411-5077b6dc7624?w=900&q=60&auto=format&fit=crop"
+            <Image 
+               src={AB1}
               alt="About"
               className="rounded-2xl shadow-xl border border-gray-200"
               data-aos="fade-right"
@@ -45,6 +49,46 @@ export default function AboutPage() {
                 From elegant, unisex clothing to refreshing organic beverages, we celebrate individuality and sustainability. Each piece and product reflects our commitment to quality, comfort, and the environment.
               </p>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* NEW ABOUT CONTENT */}
+      <section className="py-16 bg-[#f9f9f9]">
+        <div className="container mx-auto px-4">
+          <div className="grid md:grid-cols-2 gap-10 items-center">
+
+            <div data-aos="fade-left">
+              <h2 className="text-[#ff8c00] font-extrabold text-2xl tracking-wide">
+                What We Offer
+              </h2>
+
+              <p className="mt-4 text-gray-700 leading-relaxed">
+                We sell natural blended drinks at wholesale prices. You can call for your supplies for all events within Abuja.
+              </p>
+
+              <p className="mt-3 text-gray-700 leading-relaxed">
+                We also deal in wholesale kiddies' wears. For men, we sell yards like Casmel, Shedda, and other quality fabrics for wholesale.
+              </p>
+
+              <p className="mt-3 text-gray-700 leading-relaxed">
+                We sell wrappers in wholesale — for your Ashibi, you are in the right place.
+              </p>
+
+              <p className="mt-3 text-gray-700 leading-relaxed">
+                For our clothing, we ship all over Nigeria. Just patronize, and it will be delivered to your doorstep.
+              </p>
+            </div>
+
+
+            <Image 
+               src={AB2}
+              alt="About"
+              className="rounded-2xl shadow-xl border border-gray-200"
+              data-aos="fade-right"
+            />
+
+
           </div>
         </div>
       </section>

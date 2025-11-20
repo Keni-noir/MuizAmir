@@ -27,8 +27,8 @@ export default function CatalogPage() {
     return products.filter((p) => p.category === selectedCategory);
   }, [selectedCategory]);
 
-  // Categories for buttons
-  const categories = ["All", "Tye & Dye", "Ankara"];
+  // Categories for buttons (added "Material")
+  const categories = ["All", "Tye & Dye", "Ankara", "Material"];
 
   return (
     <>
@@ -105,7 +105,7 @@ export default function CatalogPage() {
                 >
                   <Image
                     src={p.img}
-                    alt='Product Image'
+                    alt="Product Image"
                     width={400}
                     height={256}
                     className="w-full h-64 object-cover"
@@ -114,7 +114,7 @@ export default function CatalogPage() {
                   <div className="p-6">
                     <h5 className="font-bold text-lg">{p.title}</h5>
                     <p className="text-gray-600 text-sm mt-1">
-                      {p.price} • Elegant & timeless
+                      {p.price}/yards • Elegant & timeless
                     </p>
 
                     {/* Quantity Controls */}

@@ -1,6 +1,6 @@
-// components/Navbar.tsx
 "use client";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { ShoppingCartIcon } from "lucide-react";
 import { useCartStore } from "@/store/cart-store";
@@ -11,12 +11,18 @@ export default function Navbar() {
   const { items } = useCartStore();
   const cartCount = items.reduce((acc, item) => acc + item.quantity, 0);
 
+  const pathname = usePathname(); // get current route
+
   useEffect(() => {
     const onScroll = () => setShrink(window.scrollY > 50);
     onScroll();
     window.addEventListener("scroll", onScroll);
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
+
+  // helper to determine active link
+  const isActive = (href: string) =>
+    pathname === href ? "text-[#ff8c00]" : "hover:text-[#ff8c00]";
 
   return (
     <header
@@ -37,16 +43,16 @@ export default function Navbar() {
 
           {/* Desktop Nav */}
           <nav className="hidden md:flex gap-8 items-center font-medium">
-            <Link className="hover:text-[#ff8c00] transition" href="/">
+            <Link className={`${isActive("/")} transition`} href="/">
               Home
             </Link>
-            <Link className="hover:text-[#ff8c00] transition" href="/about">
+            <Link className={`${isActive("/about")} transition`} href="/about">
               About
             </Link>
-            <Link className="hover:text-[#ff8c00] transition" href="/catalog">
+            <Link className={`${isActive("/catalog")} transition`} href="/catalog">
               Catalog
             </Link>
-            <Link className="hover:text-[#ff8c00] transition" href="/contact">
+            <Link className={`${isActive("/contact")} transition`} href="/contact">
               Contact
             </Link>
 
@@ -86,10 +92,10 @@ export default function Navbar() {
         {/* Mobile Menu */}
         {open && (
           <div className="md:hidden mt-3 flex flex-col gap-3 pb-4 text-white font-medium">
-            <Link className="hover:text-[#ff8c00] transition" href="/">Home</Link>
-            <Link className="hover:text-[#ff8c00] transition" href="/about">About</Link>
-            <Link className="hover:text-[#ff8c00] transition" href="/catalog">Catalog</Link>
-            <Link className="hover:text-[#ff8c00] transition" href="/contact">Contact</Link>
+            <Link className={`${isActive("/")} transition`} href="/">Home</Link>
+            <Link className={`${isActive("/about")} transition`} href="/about">About</Link>
+            <Link className={`${isActive("/catalog")} transition`} href="/catalog">Catalog</Link>
+            <Link className={`${isActive("/contact")} transition`} href="/contact">Contact</Link>
           </div>
         )}
       </div>
