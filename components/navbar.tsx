@@ -32,7 +32,7 @@ export default function Navbar() {
             href="/"
             className="text-[#ff8c00] tracking-wide font-bold text-2xl hover:opacity-90 transition"
           >
-            Mizzaminu
+            MuizAmir
           </Link>
 
           {/* Desktop Nav */}
