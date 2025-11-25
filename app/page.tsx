@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { products } from "@/data/products";
 import { useEffect, useState } from "react";
+import image from "/public/images/BG.jpeg"
 
 export default function HomePage() {
   const [carouselItems, setCarouselItems] = useState<typeof products>([]);
@@ -29,18 +30,13 @@ export default function HomePage() {
       {/* HERO SECTION */}
       <section
         className="relative flex items-center justify-center text-center text-white"
-        style={{
-          backgroundImage:
-            "url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1200&q=60&auto=format&fit=crop')",
-          backgroundSize: "cover",
-          backgroundPosition: "center",
-        }}
       >
-        <div className="absolute inset-0 bg-blue-900/60 backdrop-blur-sm"></div>
+        <Image src={image} alt="image" className="mx-auto w-3xl" fill/>
+        <div className="absolute inset-0 bg-blue-900/60 backdrop-blur-xm"></div>
 
         <div className="relative z-10 container mx-auto px-6 py-24 min-h-[85vh] flex flex-col justify-center">
           <h1 className="text-4xl md:text-7xl font-extrabold drop-shadow-lg" data-aos="fade-up">
-            Style Meets Nature
+            MUIZAMIR VENTURES
           </h1>
 
           <p
