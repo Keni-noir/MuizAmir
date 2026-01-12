@@ -122,7 +122,7 @@ export default function HomePage() {
 
       <div className="relative z-10 container mx-auto px-6">
         <h2 className="text-3xl md:text-4xl font-extrabold mb-4 drop-shadow-lg">
-          Join the Mizzaminu Lifestyle
+          Join the MuizAmir Lifestyle
         </h2>
         <p className="text-base md:text-lg opacity-90 mb-6">
           Where comfort, style, and wellness meet in perfect harmony.

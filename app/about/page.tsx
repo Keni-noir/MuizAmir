@@ -47,7 +47,7 @@ export default function AboutPage() {
               </h2>
 
               <p className="mt-4 text-gray-700 leading-relaxed text-sm sm:text-base">
-                Mizzaminu Ventures is a small business with a big vision — to
+                MuizAmir Ventures is a small business with a big vision — to
                 combine the art of fashion with the essence of natural living.
               </p>
 
@@ -108,7 +108,7 @@ export default function AboutPage() {
   <div className="container mx-auto max-w-3xl px-6 text-center">
 
     <h2 className="text-[#ff8c00] font-extrabold text-2xl mb-6">
-      Inside Mizzaminu Ventures
+      Inside MuizAmir Ventures
     </h2>
 
     <video
