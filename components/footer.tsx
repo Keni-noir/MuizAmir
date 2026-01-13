@@ -25,7 +25,7 @@ export default function Footer() {
           </p>
           <p className="flex items-center justify-center md:justify-start gap-2">
             <MapPin className="h-5 w-5 text-[#ff8c00]" />
-            27 Mami1 Maitaima, Abuja.
+            27 Mami 1 Lungi Barracks, Maitaima, Abuja.
           </p>
         </div>
 
@@ -34,7 +34,7 @@ export default function Footer() {
           <h3 className="text-xl font-bold text-[#ff8c00] mb-2">Follow Us</h3>
           <div className="flex justify-center md:justify-start gap-6">
             <Link
-              href="https://wa.me/2347030896102"
+              href="https://wa.me/2349073398561"
               target="_blank"
               className="flex items-center gap-1 hover:text-[#ff8c00] transition"
             >
@@ -42,7 +42,7 @@ export default function Footer() {
               WhatsApp
             </Link>
             <Link
-              href="https://instagram.com/yourhandle"
+              href="https://instagram.com/muizamir_17?igsh=a3Z5Z3JrbDR6cWxu"
               target="_blank"
               className="flex items-center gap-1 hover:text-[#ff8c00] transition"
             >
