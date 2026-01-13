@@ -19,8 +19,8 @@ export default function Footer() {
           </p>
           <p className="flex items-center justify-center md:justify-start gap-2">
             <Mail className="h-5 w-5 text-[#ff8c00]" />
-            <a href="mailto:info@mizzaminu.com" className="hover:text-[#ff8c00] transition">
-              info@mizzaminu.com
+            <a href="mailto:muizamir00@gmail.com" className="hover:text-[#ff8c00] transition">
+              muizamir00@gmail.com
             </a>
           </p>
           <p className="flex items-center justify-center md:justify-start gap-2">
